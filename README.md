@@ -67,6 +67,7 @@ source devel/setup.bash
 ```bash
 roslaunch urdf_tutorial display.launch model:=/root/catkin_ws/src/final_robot_combine_complete/urdf/final_robot_combine_complete.urdf
 ```
+<img width="661" height="489" alt="image" src="https://github.com/user-attachments/assets/325ebe73-c844-46ab-ac5e-a46170885316" />
 
 If you're not using `urdf_tutorial`, update the launch file accordingly (e.g., use `display.launch` inside your own package).
 
@@ -102,6 +103,8 @@ source devel/setup.bash
 
 roslaunch final_robot_combine_complete gazebo.launch
 ```
+<img width="975" height="506" alt="image" src="https://github.com/user-attachments/assets/22f6b0e9-c302-4989-8215-08879a3bfea2" />
+<img width="975" height="534" alt="image" src="https://github.com/user-attachments/assets/134c34c9-53ec-4347-b7d9-0ebdff0084b2" />
 
 ---
 
